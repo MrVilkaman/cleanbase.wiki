@@ -72,7 +72,7 @@ void subscribe(Observable<T> observable, Subscriber<T> subscriber)
 void subscribe(Observable<T> observable)
 ```
 
-Повторят метод выше, но ответ принимает во [`ViewSubscriber`](www)
+Повторят метод выше, но ответ принимает во [`ViewSubscriber`](ViewSubscriber)
 
 ```
 void subscribeUI(Observable<T> observable, Subscriber<T> subscriber)
